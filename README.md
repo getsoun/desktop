@@ -55,3 +55,7 @@ The idea, the design and the decisions are human. The code was written together 
 [Claude](https://claude.com/claude-code).
 
 Found a bug? Write to [@getsoun](https://t.me/getsoun).
+
+## License
+
+[GPL-3.0](LICENSE). The soun name and logo are not covered by it, so give your own version another name and icon.

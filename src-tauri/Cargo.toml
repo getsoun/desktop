@@ -3,6 +3,8 @@ name = "soun"
 version = "0.4.1"
 description = "soun for Windows and Linux"
 edition = "2021"
+license = "GPL-3.0-only"
+repository = "https://github.com/getsoun/desktop"
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
