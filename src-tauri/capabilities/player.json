@@ -1,0 +1,45 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "player",
+  "description": "Everything the player page may call",
+  "windows": [
+    "main"
+  ],
+  "remote": {
+    "urls": [
+      "https://soun.bonnyhka.dev/*"
+    ]
+  },
+  "permissions": [
+    "core:window:allow-minimize",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-internal-toggle-maximize",
+    "core:window:allow-is-maximized",
+    "core:window:allow-close",
+    "core:window:allow-start-dragging",
+    "opener:allow-open-url",
+    {
+      "identifier": "opener:allow-open-url",
+      "allow": [
+        {
+          "url": "spotify:*"
+        }
+      ]
+    },
+    "opener:allow-default-urls",
+    "allow-music-dirs",
+    "allow-music-roots",
+    "allow-pick-folder",
+    "allow-scan-music",
+    "allow-read-song",
+    "allow-song-cover",
+    "allow-media-state",
+    "allow-tray-words",
+    "allow-discord-status",
+    "allow-update-part",
+    "allow-update-ready",
+    "allow-update-restart",
+    "allow-move-put",
+    "allow-move-done"
+  ]
+}

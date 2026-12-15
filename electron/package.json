@@ -1,0 +1,8 @@
+{
+  "name": "soun",
+  "version": "0.4.1",
+  "description": "soun for Linux: the window in Chromium",
+  "private": true,
+  "desktopName": "soun.desktop",
+  "main": "main.cjs"
+}

@@ -1,0 +1,45 @@
+[package]
+name = "soun"
+version = "0.4.1"
+description = "soun for Windows and Linux"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-opener = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# tags
+lofty = "0.22"
+# self-update
+minisign-verify = "0.3"
+base64 = "0.23"
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39" # keep in step with Tauri
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_Com", "Win32_System_Pipes", "Win32_System_Registry", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+# keep in step with Tauri
+[target.'cfg(target_os = "linux")'.dependencies]
+webkit2gtk = { version = "3.1", features = ["v2_40"] }
+gtk = "0.19"
+# desk.rs
+wayland-client = "0.31"
+wayland-protocols = { version = "0.32", features = ["client", "unstable", "staging"] }
+# engine.rs
+dirs = "7"
+sha2 = "0.11"
+tar = "0.4"
+ureq = "3"
+zstd = "0.13"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
