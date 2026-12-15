@@ -21,7 +21,7 @@ Linux started the same way with WebKitGTK, but scrolling the player took more th
 downloads [Electron](https://www.electronjs.org) on first start, moves your data over and opens the window there. WebKitGTK stays as
 a fallback for systems where Chromium's sandbox isn't allowed.
 
-| | |
+| File | What it does |
 | --- | --- |
 | `src-tauri/src/main.rs` | window, tray, commands the page can call |
 | `src-tauri/src/local.rs` | local music, and which folders the page may read |
